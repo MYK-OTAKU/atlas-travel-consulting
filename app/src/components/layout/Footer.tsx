@@ -188,11 +188,24 @@ export default function Footer() {
 
       {/* Bottom Bar */}
       <div className="border-t border-gray-800">
-        <div className="container-custom py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-gray-500 text-sm">
-            © {currentYear} {SITE_CONFIG.name}. Tous droits réservés.
-          </p>
-          <p className="text-gray-600 text-xs">
+        <div className="container-custom py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+          <div className="flex flex-col gap-1 items-center sm:items-start">
+            <p className="text-gray-500 text-sm">
+              © {currentYear} {SITE_CONFIG.name}. Tous droits réservés.
+            </p>
+            <p className="text-gray-500 text-sm">
+              Made with ❤️ by{" "}
+              <a
+                href="https://mohamedyehiyakoita.me"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-white transition-colors"
+              >
+                MYKDEV CONSULTING
+              </a>
+            </p>
+          </div>
+          <p className="text-gray-600 text-xs sm:text-right mt-2 sm:mt-0">
             Bamako, Mali — Votre partenaire de confiance
           </p>
         </div>
